@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: scikit-build-core
-  version: "1.2.0"
+  version: "1.2.1"
   python_min: '3.10'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/scikit_build_core-${{ version }}.tar.gz
-  sha256: 03ee1bc2e82c238fa175a805444f9d1587e0e36fd55243b14486c970d8601826
+  sha256: 551b512ec95dcaf83d9b7cbdbf75f3c48a32f957a0c276a278acbe026c1639d3
 
 build:
   number: 0
